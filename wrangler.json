@@ -1,0 +1,17 @@
+{
+  "name": "agenda-cordobesista-actualizar",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-20",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGINS": "https://www.cordobacf.com,https://cordobacf.com"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "AGENDA_GATE", "class_name": "AgendaGate" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["AgendaGate"] }
+  ]
+}
